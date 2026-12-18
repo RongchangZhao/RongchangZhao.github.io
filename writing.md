@@ -18,9 +18,9 @@
 
 形成一条**容易识别且可以验证的证据链**：
 
-- **为什么值得研究 $\rightarrow$ 别人为什么不行了$\rightarrow$你为什么能行$\rightarrow$你怎么行的$\rightarrow$你真的行了吗**
+- **为什么值得研究 $\rightarrow$ 别人为什么不行了 $\rightarrow$ 你为什么能行 $\rightarrow$ 你怎么行的 $\rightarrow$ 你真的行了吗**
 
-- 研究的问题是什么，对谁有什么价值$\rightarrow$ 现有方法碰到什么问题了，research gap是什么 $\rightarrow$  你通过实验观察到了什么，或者通过分析得到了什么motivation/假设（如果怎么这么，就会怎么怎么，这时候不需要考虑具体如何实现，只是概念上） $\rightarrow$  模型设计（在observation或假设的基础上，你对现有paradigm/ framework/ approach 做了哪些特殊设计或改进，这时候考虑具体实现，如何用创新技术把前面的概念落地） $\rightarrow$ 实验验证（通过设计实验，验证observation/假设的正确性，整体框架的最优性，每个设计细节的有效性）
+- 研究的问题是什么，对谁有什么价值 $\rightarrow$ 现有方法碰到什么问题了，research gap是什么 $\rightarrow$  你通过实验观察到了什么，或者通过分析得到了什么motivation/假设（如果怎么这么，就会怎么怎么，这时候不需要考虑具体如何实现，只是概念上） $\rightarrow$  模型设计（在observation或假设的基础上，你对现有paradigm/ framework/ approach 做了哪些特殊设计或改进，这时候考虑具体实现，如何用创新技术把前面的概念落地） $\rightarrow$ 实验验证（通过设计实验，验证observation/假设的正确性，整体框架的最优性，每个设计细节的有效性）
 
 - 时刻记得你的读者，你的故事讲给他听，你的论文写给他看，他理解了吗，他会不会没看懂，会不会误解你，你写的是他想看的吗？
 
